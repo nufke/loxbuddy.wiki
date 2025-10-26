@@ -1,3 +1,3 @@
 Welcome to the LoxBuddy wiki!
 
-[Example](./example)
+*No news on the wiki yet*
