@@ -131,6 +131,7 @@ or submit a [pull request](https://github.com/nufke/loxbuddy/pulls).
 | Push messages (internet)    | Not started              |
 | Screensaver / Lockscreen    | Available                |
 | Settings menu               | Under development        |
+| Sorting of controls         | Under development        |
 | Splashscreen                | Not started              |
 | Statistics / history        | Not started              |
 | Statusbar (time, temp, etc) | Available                |
@@ -142,9 +143,9 @@ or submit a [pull request](https://github.com/nufke/loxbuddy/pulls).
 ## Other ideas
 
  * Region dependent number formatting or scientific notation (e.g. 1000000 displayed as 1.000.000 or 1,000,000 or 1E+06 )
- * Option to disable control pushdown to detailed level
+ * Protected categories
  * Temperature notation (°C / °F)
  * Interface with Synology DSM (e.g. Surveillance Station)
  * Biometic control / screen unlock (e.g. TouchID, FaceID)
- * Near Field Communcation
+ * Near Field Communication
  * QR code scanning
