@@ -1,6 +1,6 @@
 This page lists the development status of the controls and subcontrols, and future requirements and features.
-For additional requests or ideas, you can raise an [Issue](https://github.com/nufke/loxbuddy/issues) 
-or submit a [Pull Request](https://github.com/nufke/loxbuddy/pulls).
+For additional requests or ideas, you can raise an [issue](https://github.com/nufke/loxbuddy/issues)
+or submit a [pull request](https://github.com/nufke/loxbuddy/pulls).
 
 ## Controls
 
@@ -114,7 +114,7 @@ or submit a [Pull Request](https://github.com/nufke/loxbuddy/pulls).
 | WindowMonitor            | Available         |                             |
 | Universal                | Not started       |                             |
 
-## Feature list under development
+## Feature list
 
 | Feature                      | Status                   |
 |------------------------------|--------------------------|
@@ -124,7 +124,7 @@ or submit a [Pull Request](https://github.com/nufke/loxbuddy/pulls).
 | Battery status update        | Not started              |
 | Connection status            | Available                |
 | Dark / Light themes          | Available                |
-| Demo mode                    | Available                | 
+| Demo /test mode              | Available                | 
 | Internationalization         | Available (NL, DE, US)   |
 | Kiosk / room mode (tablet)   | Not started              |
 | LoxBerry plugins             | Not started              |
@@ -141,6 +141,7 @@ or submit a [Pull Request](https://github.com/nufke/loxbuddy/pulls).
 | Statusbar (time, temp, etc.) | Available                |
 | System messages              | Available                |
 | User calendar                | Not started              |
+| User-defined icons           | Available                |
 | Voice control                | Not started              |
 | Weather forecast             | Available (Weather4Lox)  |
 | WebSocket comm to Miniserver | Available                |
