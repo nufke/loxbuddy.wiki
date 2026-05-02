@@ -70,10 +70,10 @@ or submit a [pull request](https://github.com/nufke/loxbuddy/pulls).
 | LightV2                  | Not started       |                                       |
 | LoadManager              | Available         |                                       |
 | MailBox                  | Not started       |                                       |
-| Map\*                    | Available         | LoxBuddy only (using Webpage control) |
+| Map\*                    | Available         | uses InfoOnlyText control             |
 | Media                    | Not started       |                                       |
 | MediaClient              | Not started       |                                       |
-| Meter                    | Under development | No statistics yet                     |
+| Meter                    | Under development |                                       |
 | MeterV2                  | Not started       |                                       |
 | MultifunctionSW          | Not started       |                                       |
 | NFCCodeTouch             | Not started       |                                       |
@@ -91,7 +91,7 @@ or submit a [pull request](https://github.com/nufke/loxbuddy/pulls).
 | Sauna                    | Not started       |                                       |
 | Sequential               | Not started       |                                       |
 | Slider                   | Available         |                                       |
-| SmokeAlarm               | Under development | No alarm notifications yet             |
+| SmokeAlarm               | Under development | No alarm notifications yet            |
 | SolarPump                | Not started       |                                       |
 | SolarPumpController      | Not started       |                                       |
 | SpotPriceOptimizer       | Not started       |                                       |
