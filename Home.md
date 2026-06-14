@@ -3,3 +3,5 @@
 [Status](Status)
 
 [Screenshots](Screenshots)
+
+[Map](Map)
