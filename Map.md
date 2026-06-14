@@ -60,7 +60,7 @@ In addition to the map information, a list of icon-based markers can be added. w
 The object should be send as *stringified* text message to the Virtual Text Marker. Note that we again replaced `#` by a `%23` to avoid interpretation issues.
 
 ```
-https://User:Password@MiniserverIP/dev/sps/io/map_url{"map":"osm","coordinates":[4.898829,52.373104],"zoom":19,"icons":[{"coordinates":[4.898829,52.373104],"name":"hugeicons:car-05","color":"%23ef4444","bgColor":"%23ffffff"},{"coordinates":[4.89895,52.373104],"name":"tabler:armchair","color":"%233b82f6","bgColor":"%23ffffff"}]}
+http://User:Password@MiniserverIP/dev/sps/io/map_url{"map":"osm","coordinates":[4.898829,52.373104],"zoom":19,"icons":[{"coordinates":[4.898829,52.373104],"name":"hugeicons:car-05","color":"%23ef4444","bgColor":"%23ffffff"},{"coordinates":[4.89895,52.373104],"name":"tabler:armchair","color":"%233b82f6","bgColor":"%23ffffff"}]}
 ```
 
 ## Screenshot
