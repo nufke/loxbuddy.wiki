@@ -10,7 +10,7 @@ Use the `URL` field in the Webpage control to specify the OpenStreetMap location
 The most basic map URL describing a specific location and region of the map has the following form:
 
 ```
-http://www.openstreetmap.org/#map=<zoom>/<latitude>/<longitude>
+https://www.openstreetmap.org/#map=<zoom>/<latitude>/<longitude>
 ```
 
 The `latitude` and `longitude` refer to the location of the centre of the map, the `zoom` level gives its scale.In zoom level 13, the scale is ≈ 13 metres per pixel. Larger zoom values give a more accurate scale, and successive zoom levels differ by a factor 2. By default a blue marker is placed at the center of the map.
@@ -25,7 +25,7 @@ As the Webpage control has no inputs. The specified map is *static* and cannot b
 
 ## Map using Marker (InfoOnlyText) control
 
-Place a marker in your Loxone Config setup, and specify `Text` as input type. Attach a Virtual Text Input to the Marker, and give it a name (e.g. map_url). Now you can send the map URL as text to the Marker. Note that the hash character (`#`) should be replaced by `%23` otherwise the Virtual Text Input does not process the entire string:
+Place a marker in your Loxone Config setup, and specify `Text` as input type. Attach a Virtual Text Input to the Marker, and give it a name (e.g. `map_url`). Now you can send the map URL as text to the Marker. Note that the hash character (`#`) should be replaced by `%23` otherwise the Virtual Text Input does not process the entire string:
 
 ```
 http://User:Password@MiniserverIP/dev/sps/io/map_url/https://www.openstreetmap.org/%23map=19/52.373104/4.898829
@@ -60,7 +60,7 @@ In addition to the map information, a list of icon-based markers can be added. w
 The object should be send as *stringified* text message to the Virtual Text Marker. Note that we again replaced `#` by a `%23` to avoid interpretation issues.
 
 ```
-http://User:Password@MiniserverIP/dev/sps/io/map_url{"map":"osm","coordinates":[4.898829,52.373104],"zoom":19,"icons":[{"coordinates":[4.898829,52.373104],"name":"hugeicons:car-05","color":"%23ef4444","bgColor":"%23ffffff"},{"coordinates":[4.89895,52.373104],"name":"tabler:armchair","color":"%233b82f6","bgColor":"%23ffffff"}]}
+https://User:Password@MiniserverIP/dev/sps/io/map_url{"map":"osm","coordinates":[4.898829,52.373104],"zoom":19,"icons":[{"coordinates":[4.898829,52.373104],"name":"hugeicons:car-05","color":"%23ef4444","bgColor":"%23ffffff"},{"coordinates":[4.89895,52.373104],"name":"tabler:armchair","color":"%233b82f6","bgColor":"%23ffffff"}]}
 ```
 
 ## Screenshot
