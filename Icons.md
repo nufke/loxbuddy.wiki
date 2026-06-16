@@ -11,5 +11,5 @@ In addition, LoxBuddy defines its own icon set, which covers the required icons 
 The table below shows the mapping table listing the original icon name and the icon applied by LoxBuddy.
 
 | icon | Original icon name | LoxBuddy icon name |
--------}--------------------|--------------------}
+-------}--------------------|--------------------|
 | <img src="https://api.iconify.design/hugeicons/3d-printer" width="24" height="24" /> | IconsFilled/3d-printer.svg  | hugeicons:3d-printer    |
