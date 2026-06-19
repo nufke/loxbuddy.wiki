@@ -1,5 +1,3 @@
-# Icons
-
 LoxBuddy uses the [Iconify](https://iconify.design/) repository and API for the icons in cards and controls. A LoxBuddy-specific icon set has been created to complement the library for smart home applications. 
 
 LoxBuddy maps existing icon names coming from your Loxone Config structure to Iconify and LoxBuddy icon names. The table below shows the icon names and the equivalent name used in the LoxBuddy App.
