@@ -668,3 +668,6 @@ In case you like to request new icons in LoxBuddy, you can raise an [issue][issu
 | ![icon](https://api.iconify.design/lucide/x.svg?height=24&color=%23ffffff) | x | lucide | x |
 | ![icon](https://api.iconify.design/lucide/undo-2.svg?height=24&color=%23ffffff) | undo-2 | lucide | undo-2 |
 | ![icon](https://api.iconify.design/hugeicons/border-none-02.svg?height=24&color=%23ffffff) | border-none-02 | hugeicons | unknown |
+
+[issue]: https://github.com/nufke/loxbuddy/issues
+[pull request]: https://github.com/nufke/loxbuddy/pulls
