@@ -6,7 +6,7 @@ LoxBuddy maps existing icon names coming from your Loxone Config structure to Ic
 
 ## User-defined icons
 
-You can define your own [Iconify icons](https://icon-sets.iconify.design/) and map them to existing legacy icon names.
+You can select your own [Iconify icons](https://icon-sets.iconify.design/) and map them to existing legacy icon names.
 The format for the icon mapping is as follows:
 
 ```json
